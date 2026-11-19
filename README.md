@@ -24,6 +24,7 @@ is not shown the rest of the catalog.
 | App | Privacy Policy | Support |
 | --- | --- | --- |
 | Flow | https://flowwish.app/flow/ | https://flowwish.app/flow/support/ |
+| Hum | https://flowwish.app/hum/ | support@flowwish.app |
 | Lull | https://flowwish.app/lull/ | support@flowwish.app |
 | Meluva | https://flowwish.app/meluva/ | https://flowwish.app/meluva/support/ |
 | Odo | https://flowwish.app/odo/ | https://flowwish.app/odo/support/ |
