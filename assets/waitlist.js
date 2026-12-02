@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const apps = { flow: 'Flow', odo: 'Odo', pastetrail: 'PasteTrail' };
+  const apps = { odo: 'Odo' };
   const strings = {
     en: {
       saving: 'Saving…',

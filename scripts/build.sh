@@ -25,9 +25,10 @@ for f in index.html zh/index.html 404.html _redirects _headers _routes.json .wel
   [ -f "dist/$f" ] || { echo "build: missing dist/$f" >&2; exit 1; }
 done
 
-# The flowwish.app zone lets browsers cache CSS/JS for hours, so stamp each
+# The flowwish.app zone lets browsers cache CSS/JS/icons for hours, so stamp each
 # reference with a content hash. The source HTML stays unversioned.
-for f in assets/site.css assets/fluid.js assets/waitlist.js style.css; do
+for f in assets/site.css assets/fluid.js assets/waitlist.js style.css assets/apps/*; do
+  [ -f "dist/$f" ] || continue
   v=$(shasum "dist/$f" | cut -c1-10)
   n=$(basename "$f" | sed 's/\./\\./g')
   find dist -name '*.html' -exec perl -pi -e "s#((?:href|src)=\"(?:[^\"]*/)?$n)\"#\$1?v=$v\"#g" {} +
