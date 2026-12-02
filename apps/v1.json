@@ -39,7 +39,7 @@
       "appStoreID": 6836595865,
       "urlScheme": "hum",
       "platforms": ["ios"],
-      "icon": "https://flowwish.app/apps/icons/hum.png",
+      "icon": "https://flowwish.app/apps/icons/hum.png?v=2",
       "name": { "en": "Hum" },
       "tagline": {
         "en": "Baby sleep sounds and lullabies",
